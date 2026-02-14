@@ -55,7 +55,7 @@ export interface WalletData {
 
 export interface Transaction {
   hash: string;
-  timestamp: Date;
+  timestamp: number;
   type: 'incoming' | 'outgoing';
   amount: string;
   amountRaw: bigint;

@@ -34,7 +34,7 @@ export async function GET(
       
       return {
         hash: tx.hash,
-        timestamp: new Date(tx.time * 1000).toISOString(),
+        timestamp: tx.time,
         type: isIncoming ? 'incoming' : 'outgoing' as 'incoming' | 'outgoing',
         amount: formatBitcoinBalance(Math.abs(tx.result)),
         amountRaw: BigInt(Math.abs(tx.result)),
