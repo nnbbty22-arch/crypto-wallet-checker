@@ -40,7 +40,7 @@ export async function GET(
       
       return {
         hash: tx.hash,
-        timestamp: new Date(parseInt(tx.timeStamp) * 1000).toISOString(),
+        timestamp: parseInt(tx.timeStamp),
         type: isIncoming ? 'incoming' as const : 'outgoing' as const,
         amount: formatEthereumBalance(tx.value),
         amountRaw: BigInt(tx.value),
